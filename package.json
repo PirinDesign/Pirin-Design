@@ -3,9 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node -e \"process.exit(0)\"",
     "bootstrap:store": "node scripts/bootstrap-store.mjs"
   },
-  "dependencies": {
+  "devDependencies": {
     "pg": "^8.16.0"
   }
 }
