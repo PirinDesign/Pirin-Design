@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>피린디자인</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Black+Han+Sans&family=Bungee+Spice&family=Noto+Sans+KR:wght@400;500;700&family=Rubik+Glitch&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/home-ix.css">
+  <link rel="stylesheet" href="css/page-themes.css">
+  <link rel="stylesheet" href="css/street-type.css">
+</head>
+<body class="home">
+  <div class="grain" aria-hidden="true">
+    <svg class="grain-svg" viewBox="0 0 400 400" preserveAspectRatio="none">
+      <filter id="grain-noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-noise)" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <header class="mast mast-home">
+    <a class="mast-mark" href="./" aria-label="피린디자인">
+      <svg class="mast-mark-svg" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <path d="M8 38 L24 6 L40 38 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M14 30 L34 30" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="24" cy="22" r="2.2" fill="currentColor"/>
+      </svg>
+      <span class="mast-word">피린디자인</span>
+    </a>
+    <button class="mast-index" type="button" aria-expanded="false" aria-controls="site-index">
+      <span class="mast-index-line" aria-hidden="true"></span>
+      <span class="mast-index-label">목록</span>
+    </button>
+  </header>
+
+  <nav class="site-index" id="site-index" hidden>
+    <ol class="site-index-list">
+      <li><a href="./" aria-current="page"><span class="site-index-num">01</span> 메인</a></li>
+      <li><a href="./brand/"><span class="site-index-num">02</span> 브랜드</a></li>
+      <li><a href="./services/"><span class="site-index-num">03</span> 서비스</a></li>
+      <li><a href="./inquiry/"><span class="site-index-num">04</span> 상담</a></li>
+    </ol>
+  </nav>
+
+  <main class="stage" id="stage">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-display" aria-hidden="true">
+        <p class="hero-display-line hero-display-line-a">Pirin</p>
+        <p class="hero-display-line hero-display-line-b">Design</p>
+        <p class="hero-display-line hero-display-line-c">Studio</p>
+      </div>
+      <div class="hero-field" aria-hidden="true">
+        <svg class="hero-field-svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="g-ember" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--ember-a)"/>
+              <stop offset="55%" stop-color="var(--ember-b)"/>
+              <stop offset="100%" stop-color="var(--ember-c)"/>
+            </linearGradient>
+            <linearGradient id="g-veil" x1="20%" y1="0%" x2="80%" y2="100%">
+              <stop offset="0%" stop-color="var(--veil-a)"/>
+              <stop offset="100%" stop-color="var(--veil-b)"/>
+            </linearGradient>
+          </defs>
+          <path class="field-strand field-strand-a" d="M-40 720 C 180 520, 320 860, 520 640 S 880 380, 1120 520"/>
+          <path class="field-strand field-strand-b" d="M-20 120 C 240 280, 420 40, 640 220 S 980 520, 1240 300"/>
+          <path class="field-strand field-strand-c" d="M80 480 C 260 360, 400 620, 580 500 S 860 300, 1180 420"/>
+          <path class="field-cut" d="M0 0 L1200 0 L1200 900 L0 900 Z" fill="url(#g-veil)"/>
+          <circle class="field-node field-node-a" cx="420" cy="360" r="5"/>
+          <circle class="field-node field-node-b" cx="760" cy="520" r="4"/>
+          <circle class="field-node field-node-c" cx="280" cy="610" r="3.5"/>
+        </svg>
+      </div>
+
+      <div class="hero-copy">
+        <p class="hero-lead">웹디자인, 홈페이지 제작</p>
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-title-line hero-title-line-a type-street iridescent skew-a">피린</span>
+          <span class="hero-title-line hero-title-line-b type-outline type-glitch skew-b">디자인</span>
+        </h1>
+        <p class="hero-note">
+          홈페이지는 텍스트를 올려두는 배경이 아닙니다.
+          읽는 순서와 여백을 먼저 짜고, 그 위에 브랜드 말투를 얹습니다.
+        </p>
+      </div>
+
+      <div class="hero-rail" aria-hidden="true">
+        <span class="hero-rail-word">여백</span>
+        <span class="hero-rail-word">순서</span>
+        <span class="hero-rail-word">말투</span>
+        <span class="hero-rail-word">오픈</span>
+      </div>
+    </section>
+
+    <section class="ledger" aria-labelledby="ledger-title">
+      <div class="ledger-sheet" aria-hidden="true">
+        <svg class="ledger-svg" viewBox="0 0 1200 320" preserveAspectRatio="none">
+          <path d="M0 220 C 220 120, 360 280, 560 180 S 920 40, 1200 140" fill="none" stroke="var(--accent)" stroke-width="1.4"/>
+          <path d="M0 260 C 260 160, 420 300, 640 210 S 980 90, 1200 190" fill="none" stroke="rgb(20 17 15 / 0.16)" stroke-width="1"/>
+          <path d="M120 0 L120 320" stroke="rgb(20 17 15 / 0.08)" stroke-width="1"/>
+          <path d="M420 0 L420 320" stroke="rgb(20 17 15 / 0.08)" stroke-width="1"/>
+          <path d="M760 0 L760 320" stroke="rgb(20 17 15 / 0.08)" stroke-width="1"/>
+        </svg>
+      </div>
+      <div class="ledger-head">
+        <p class="ledger-kicker">읽히는 순서</p>
+        <h2 class="ledger-title" id="ledger-title"><span class="type-street iridescent skew-a">화면</span><span class="type-outline skew-b">을 먼저 그립니다</span></h2>
+        <p class="ledger-lead">문장보다 격자와 면을 먼저 잡습니다. 필요한 페이지만 남기고, 남는 줄은 여백으로 바꿉니다.</p>
+      </div>
+      <ol class="ledger-lines">
+        <li>
+          <span class="ledger-num">01</span>
+          <p>첫 화면에서 말을 줄입니다. 방문자가 어디를 먼저 읽을지 정한 뒤 문장을 올립니다.</p>
+        </li>
+        <li>
+          <span class="ledger-num">02</span>
+          <p>서비스와 상담은 같은 톤으로 이어집니다. 페이지마다 말투가 바뀌지 않게 맞춥니다.</p>
+        </li>
+        <li>
+          <span class="ledger-num">03</span>
+          <p>그래픽은 파일을 붙이지 않고, 필요한 선과 면만 코드로 직접 그립니다.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="drift" aria-labelledby="drift-title">
+      <div class="drift-pin">
+        <h2 class="drift-title" id="drift-title">
+          <span class="drift-title-frag drift-title-frag-a type-street skew-a">말이</span>
+          <span class="drift-title-frag drift-title-frag-b iridescent skew-b">먼저</span>
+          <span class="drift-title-frag drift-title-frag-c type-outline type-glitch skew-c">보이게</span>
+        </h2>
+        <p class="drift-body">
+          참고 사이트를 그대로 베끼지 않습니다. 대신 질문부터 시작합니다.
+          누가 읽는지, 무엇을 남기고 싶은지, 어디까지 직접 손대실 수 있는지.
+          답이 모이면 그때 격자가 생깁니다.
+        </p>
+      </div>
+
+      <div class="drift-track">
+        <article class="drift-card drift-card-a">
+          <p class="drift-card-tag">01</p>
+          <h3 class="drift-card-head">질문</h3>
+          <p class="drift-card-text">브랜드가 이미 말하고 있는 것, 아직 말하지 못한 것을 짧게 정리합니다.</p>
+        </article>
+        <article class="drift-card drift-card-b">
+          <p class="drift-card-tag">02</p>
+          <h3 class="drift-card-head">리듬</h3>
+          <p class="drift-card-text">제목, 본문, 여백의 속도를 맞춥니다. 한 화면에 정보를 쏟아넣지 않습니다.</p>
+        </article>
+        <article class="drift-card drift-card-c">
+          <p class="drift-card-tag">03</p>
+          <h3 class="drift-card-head">손맛</h3>
+          <p class="drift-card-text">아이콘 세트 대신 필요한 선과 면만 남깁니다. 그래픽은 코드로 직접 그립니다.</p>
+        </article>
+        <article class="drift-card drift-card-d">
+          <p class="drift-card-tag">04</p>
+          <h3 class="drift-card-head">오픈</h3>
+          <p class="drift-card-text">배포 전에 모바일, 문장, 링크를 다시 읽습니다. 열리는 순간이 작업의 끝이 아닙니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="pulse" aria-labelledby="pulse-title">
+      <div class="pulse-visual" aria-hidden="true">
+        <svg class="pulse-svg" viewBox="0 0 800 800">
+          <path class="pulse-ring pulse-ring-a" d="M400 80 C 600 140, 720 320, 720 400 C 720 560, 560 720, 400 720 C 240 720, 80 560, 80 400 C 80 260, 180 120, 400 80 Z"/>
+          <path class="pulse-ring pulse-ring-b" d="M400 160 C 540 200, 640 300, 640 400 C 640 520, 520 640, 400 640 C 280 640, 160 520, 160 400 C 160 300, 260 200, 400 160 Z"/>
+          <path class="pulse-spine" d="M400 120 L400 680"/>
+          <path class="pulse-cross" d="M220 400 L580 400"/>
+        </svg>
+      </div>
+      <div class="pulse-copy">
+        <h2 class="pulse-title" id="pulse-title"><span class="type-street iridescent-alt skew-a">작업</span> <span class="type-outline skew-b">문의</span></h2>
+        <p class="pulse-text">
+          처음 여는 사이트든 기존 페이지 손보기든, 필요한 범위와 일정부터 짚습니다.
+          상담 페이지에서 질문을 남기거나 카카오로 연락해 주세요.
+        </p>
+        <a class="pulse-cta" href="./inquiry/">상담 페이지로</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="site-footer-top">
+      <p class="site-footer-name">피린디자인</p>
+      <div class="site-footer-actions">
+        <a class="site-footer-talk" data-kakao-channel href="http://pf.kakao.com/_xnxdDKX">카카오로 상담</a>
+        <a class="site-footer-form" href="./inquiry/">접수 폼</a>
+      </div>
+    </div>
+    <nav class="site-footer-legal" aria-label="약관">
+      <a href="./legal/terms/">이용약관</a>
+      <a href="./legal/privacy/">개인정보처리방침</a>
+      <a href="./legal/consent/">개인정보수집이용</a>
+    </nav>
+    <div class="site-footer-biz">
+      <p>사업자번호 211-23-56215</p>
+      <p>대표자 최재균</p>
+      <p>사업자명 피린디자인</p>
+      <p>주소 서울특별시 동작구 만양로14나길 3, 301호(노량진동)</p>
+      <p>대표번호 <a href="tel:01081120961">010-8112-0961</a></p>
+      <p>대표메일 <a href="mailto:amoszimi@naver.com">amoszimi@naver.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/home-ix.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+:root {
+  --font-glitch: "Rubik Glitch", system-ui, sans-serif;
+  --font-spice: "Bungee Spice", system-ui, sans-serif;
+  --font-street-kr: "Black Han Sans", "Bagel Fat One", sans-serif;
+  --font-en: var(--font-glitch);
+  --font-kr: "Noto Sans KR", sans-serif;
+  --font-body: var(--font-kr);
+  --font-display: var(--font-glitch);
+}
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+.hero-title,
+.drift-title,
+.drift-card-head,
+.pulse-title,
+.page-shell-title,
+.page-block h2,
+.page-step h3,
+.inquiry-preview-title,
+.ledger-title {
+  font-family: var(--font-display);
+}

@@ -1,0 +1,11 @@
+{
+  "name": "pirin-design-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bootstrap:store": "node scripts/bootstrap-store.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  }
+}

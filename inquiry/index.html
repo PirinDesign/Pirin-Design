@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>상담 및 접수 피린디자인</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Black+Han+Sans&family=Bungee+Spice&family=Noto+Sans+KR:wght@400;500;700&family=Rubik+Glitch&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/home-ix.css">
+  <link rel="stylesheet" href="../css/page-themes.css">
+  <link rel="stylesheet" href="../css/street-type.css">
+</head>
+<body class="inquiry-page">
+  <div class="grain" aria-hidden="true">
+    <svg class="grain-svg" viewBox="0 0 400 400" preserveAspectRatio="none">
+      <filter id="grain-noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-noise)" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <header class="mast">
+    <a class="mast-mark" href="../" aria-label="피린디자인">
+      <svg class="mast-mark-svg" viewBox="0 0 48 48" role="img" aria-hidden="true">
+        <path d="M8 38 L24 6 L40 38 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M14 30 L34 30" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="24" cy="22" r="2.2" fill="currentColor"/>
+      </svg>
+      <span class="mast-word">피린디자인</span>
+    </a>
+    <button class="mast-index" type="button" aria-expanded="false" aria-controls="site-index">
+      <span class="mast-index-line" aria-hidden="true"></span>
+      <span class="mast-index-label">목록</span>
+    </button>
+  </header>
+
+  <nav class="site-index" id="site-index" hidden>
+    <ol class="site-index-list">
+      <li><a href="../"><span class="site-index-num">01</span> 메인</a></li>
+      <li><a href="../brand/"><span class="site-index-num">02</span> 브랜드</a></li>
+      <li><a href="../services/"><span class="site-index-num">03</span> 서비스</a></li>
+      <li><a href="../inquiry/" aria-current="page"><span class="site-index-num">04</span> 상담</a></li>
+    </ol>
+  </nav>
+
+  <main class="page-shell">
+    <header class="page-shell-head">
+      <p class="page-shell-kicker type-glitch">Inquiry</p>
+      <h1 class="page-shell-title"><span class="type-street iridescent skew-a">상담</span> <span class="type-outline skew-b">접수</span></h1>
+      <p class="page-shell-lead">
+        아래 칸만 채워도 됩니다. 받은 내용을 보고 범위와 일정부터 답합니다.
+      </p>
+    </header>
+
+    <a class="inquiry-marquee" data-kakao-channel href="http://pf.kakao.com/_xnxdDKX">
+      <span class="inquiry-marquee-track" aria-hidden="true">
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+        <span>피린디자인 카카오채널 상담</span>
+      </span>
+      <span class="visually-hidden">피린디자인 카카오채널 상담</span>
+    </a>
+
+    <div class="inquiry-layout">
+      <form class="intake" id="intake" novalidate>
+        <div class="intake-visual" aria-hidden="true">
+          <svg class="intake-svg" viewBox="0 0 420 520">
+            <path d="M36 460 C 120 360, 180 500, 260 420 S 360 260, 392 180"/>
+            <path d="M48 120 L48 440"/>
+            <path d="M48 200 L320 200"/>
+            <path d="M48 320 L280 320"/>
+            <circle cx="48" cy="120" r="4"/>
+            <circle cx="48" cy="200" r="3"/>
+            <circle cx="48" cy="320" r="3"/>
+            <circle cx="48" cy="440" r="4"/>
+          </svg>
+        </div>
+
+        <fieldset class="intake-field">
+          <legend class="intake-legend">
+            <span class="intake-num">01</span>
+            <span class="intake-label">이름</span>
+          </legend>
+          <input class="intake-input" id="intake-name" name="name" type="text" autocomplete="name" required>
+        </fieldset>
+
+        <fieldset class="intake-field">
+          <legend class="intake-legend">
+            <span class="intake-num">02</span>
+            <span class="intake-label">연락처</span>
+          </legend>
+          <input class="intake-input" id="intake-contact" name="contact" type="text" autocomplete="tel" inputmode="tel" required>
+          <p class="intake-hint">전화번호나 메일 주소 중 편한 쪽을 적어 주세요.</p>
+        </fieldset>
+
+        <fieldset class="intake-field intake-field-wide">
+          <legend class="intake-legend">
+            <span class="intake-num">03</span>
+            <span class="intake-label">하시는 일</span>
+          </legend>
+          <textarea class="intake-textarea" id="intake-work" name="work" rows="3" required></textarea>
+        </fieldset>
+
+        <fieldset class="intake-field intake-field-wide">
+          <legend class="intake-legend">
+            <span class="intake-num">04</span>
+            <span class="intake-label">필요한 작업</span>
+          </legend>
+          <div class="intake-choices">
+            <label class="intake-choice">
+              <input type="checkbox" name="need" value="새 홈페이지">
+              <span>새 홈페이지</span>
+            </label>
+            <label class="intake-choice">
+              <input type="checkbox" name="need" value="기존 사이트 손보기">
+              <span>기존 사이트 손보기</span>
+            </label>
+            <label class="intake-choice">
+              <input type="checkbox" name="need" value="문장과 레이아웃 정리">
+              <span>문장과 레이아웃 정리</span>
+            </label>
+            <label class="intake-choice">
+              <input type="checkbox" name="need" value="모바일 다시 보기">
+              <span>모바일 다시 보기</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="intake-field">
+          <legend class="intake-legend">
+            <span class="intake-num">05</span>
+            <span class="intake-label">페이지 수</span>
+          </legend>
+          <div class="intake-choices intake-choices-row">
+            <label class="intake-choice">
+              <input type="radio" name="pages" value="1~3페이지" required>
+              <span>1~3페이지</span>
+            </label>
+            <label class="intake-choice">
+              <input type="radio" name="pages" value="4~6페이지">
+              <span>4~6페이지</span>
+            </label>
+            <label class="intake-choice">
+              <input type="radio" name="pages" value="아직 모름">
+              <span>아직 모름</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="intake-field">
+          <legend class="intake-legend">
+            <span class="intake-num">06</span>
+            <span class="intake-label">오픈 시기</span>
+          </legend>
+          <select class="intake-select" id="intake-timing" name="timing" required>
+            <option value="" selected disabled>시기를 골라 주세요</option>
+            <option value="2주 안">2주 안</option>
+            <option value="한 달 안">한 달 안</option>
+            <option value="2~3달">2~3달</option>
+            <option value="아직 미정">아직 미정</option>
+          </select>
+        </fieldset>
+
+        <fieldset class="intake-field intake-field-wide">
+          <legend class="intake-legend">
+            <span class="intake-num">07</span>
+            <span class="intake-label">참고 주소</span>
+          </legend>
+          <input class="intake-input" id="intake-reference" name="reference" type="url" inputmode="url" placeholder="https://">
+          <p class="intake-hint">없으면 비워 두셔도 됩니다.</p>
+        </fieldset>
+
+        <fieldset class="intake-field intake-field-wide">
+          <legend class="intake-legend">
+            <span class="intake-num">08</span>
+            <span class="intake-label">남기고 싶은 말</span>
+          </legend>
+          <textarea class="intake-textarea" id="intake-message" name="message" rows="4"></textarea>
+        </fieldset>
+
+        <fieldset class="intake-field intake-field-wide">
+          <legend class="intake-legend">
+            <span class="intake-num">09</span>
+            <span class="intake-label">동의</span>
+          </legend>
+          <label class="intake-consent">
+            <input type="checkbox" id="intake-consent" name="consent" required>
+            <span>상담을 위해 적어 주신 이름과 연락처를 답변 목적으로만 사용하는 것에 동의합니다.</span>
+          </label>
+        </fieldset>
+
+        <div class="intake-actions">
+          <button class="intake-submit" type="submit">접수하기</button>
+          <button class="intake-kakao" type="button">카카오로 보내기</button>
+        </div>
+
+        <p class="intake-flow-note">카카오로 보내기를 누르면 접수가 완료되고, 작성하신 내용이 자동으로 복사됩니다. 오른쪽 카카오채널 상담 버튼을 누른 뒤 채팅창에 붙여 넣어 주세요.</p>
+
+        <p class="intake-feedback" id="intake-feedback" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="inquiry-side" aria-label="상담 안내">
+        <div class="inquiry-preview" id="intake-preview" aria-live="polite">
+          <p class="inquiry-preview-kicker">접수 요약</p>
+          <h2 class="inquiry-preview-title">아직 적은 내용이 없습니다</h2>
+          <p class="inquiry-preview-body">이름과 연락처를 적으면 여기에 짧게 정리됩니다.</p>
+        </div>
+
+        <div class="inquiry-stack">
+          <a class="inquiry-channel" data-kakao-channel href="http://pf.kakao.com/_xnxdDKX">
+            <span>카카오채널</span>
+            피린디자인
+          </a>
+          <a class="inquiry-phone" href="tel:01081120961">
+            <span>전화</span>
+            010 8112 0961
+          </a>
+          <a class="inquiry-mail" href="mailto:amoszimi@naver.com">
+            <span>메일</span>
+            amoszimi@naver.com
+          </a>
+        </div>
+
+        <div class="page-aside-card">
+          <h2>응답</h2>
+          <p>받은 내용을 보고 범위와 일정을 먼저 답합니다. 숫자만 먼저 던지지 않습니다.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="site-footer-top">
+      <p class="site-footer-name">피린디자인</p>
+      <div class="site-footer-actions">
+        <a class="site-footer-talk" data-kakao-channel href="http://pf.kakao.com/_xnxdDKX">카카오로 상담</a>
+        <a class="site-footer-form" href="../inquiry/">접수 폼</a>
+      </div>
+    </div>
+    <nav class="site-footer-legal" aria-label="약관">
+      <a href="../legal/terms/">이용약관</a>
+      <a href="../legal/privacy/">개인정보처리방침</a>
+      <a href="../legal/consent/">개인정보수집이용</a>
+    </nav>
+    <div class="site-footer-biz">
+      <p>사업자번호 211-23-56215</p>
+      <p>대표자 최재균</p>
+      <p>사업자명 피린디자인</p>
+      <p>주소 서울특별시 동작구 만양로14나길 3, 301호(노량진동)</p>
+      <p>대표번호 <a href="tel:01081120961">010-8112-0961</a></p>
+      <p>대표메일 <a href="mailto:amoszimi@naver.com">amoszimi@naver.com</a></p>
+    </div>
+  </footer>
+
+  <div class="intake-alert" id="intake-alert" hidden>
+    <div class="intake-alert-sheet" role="alertdialog" aria-modal="true" aria-labelledby="intake-alert-title" aria-describedby="intake-alert-body">
+      <p class="intake-alert-kicker" id="intake-alert-kicker">접수</p>
+      <h2 class="intake-alert-title" id="intake-alert-title"></h2>
+      <p class="intake-alert-body" id="intake-alert-body"></p>
+      <button class="intake-alert-act" type="button" id="intake-alert-close">확인</button>
+    </div>
+  </div>
+
+  <script src="../js/home-ix.js"></script>
+  <script type="module" src="../js/inquiry-form.js"></script>
+</body>
+</html>
